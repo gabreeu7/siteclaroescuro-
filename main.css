@@ -1,0 +1,42 @@
+/* Variáveis globais */
+:root {
+    --green: #00FF00;
+    --white: #ffffff;
+    --black: #000000;
+}
+
+/* Tema claro */
+.light-theme {
+    --bg: var(--green);
+    --fontColor: var(--black);
+}
+
+/* Tema escuro */
+.dark-theme {
+    --bg: var(--black);
+    --fontColor: var(--green);
+}
+
+/* Aplicação geral */
+body {
+    background: var(--bg);
+    color: var(--fontColor);
+    font-family: Arial;
+    text-align: center;
+}
+
+/* Lista */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin: 10px 0;
+}
+
+/* Botão */
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
